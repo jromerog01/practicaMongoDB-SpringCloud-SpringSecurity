@@ -1,0 +1,38 @@
+{
+  "_id": "1001",
+  "nombre": "Juan Pérez",
+  "email": "juan.perez@email.com",
+  "estatus": "ACTIVO",
+
+
+  "direccion": {
+    "calle": "Av. Reforma",
+    "numero": "123",
+    "colonia": "Juárez",
+    "codigoPostal": "06600"
+  },
+
+  "contacto": {
+    "nombre": "María López",
+    "telefono": "5551234567"
+  },
+
+  "productos": [
+    {
+      "sku": "PROD-001",
+      "nombre": "Taladro",
+      "cantidad": 2
+    },
+    {
+      "sku": "PROD-002",
+      "nombre": "Juego de brocas",
+      "cantidad": 1
+    }
+  ],
+
+  "gestor": {
+    "$ref": "usuarios",
+    "$id": "5001"
+  }
+
+}
